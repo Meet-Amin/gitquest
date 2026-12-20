@@ -1,0 +1,18 @@
+export const commands = [
+  ["pwd", "Show the folder you’re in"],
+  ['echo "text" > <file>', "Write a line to a file, replacing its contents"],
+  ["ls", "List the files in your folder"],
+  ["cat <file>", "Read a text file"],
+  ["git init", "Set up Git history in this folder"],
+  ["git status", "See what changed and what’s ready to save"],
+  ["git add <file>", "Select the current file contents for the next commit"],
+  ['git commit -m "message"', "Save selected changes with a note"],
+  ["git log", "Show commit history"],
+  ["git diff", "Inspect edits you haven’t selected yet"],
+  ["git branch", "List local branches"],
+  ["git switch <branch>", "Switch branches"],
+  ["git diff --staged", "Compare selected changes with the last commit"],
+  ["git log --oneline", "Read a short list of saved versions"],
+  ["git switch -c <name>", "Start a new line of work and move to it"],
+  ["git checkout <name>", "Switch to an existing line of work"],
+];

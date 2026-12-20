@@ -1,0 +1,82 @@
+.console {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.console .bar,
+.console h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-left: 8px;
+}
+.console {
+  background: #090b0f;
+  height: clamp(245px, 30vh, 500px);
+}
+
+.console .bar {
+  background: var(--card);
+  padding-right: 6px;
+}
+.sim-label {
+  font: 10px var(--font-mono);
+  letter-spacing: 0.08em;
+  color: var(--primary);
+  padding: 3px 6px;
+  border: 1px solid #b5ff653f;
+  border-radius: 4px;
+}
+.output,
+.prompt {
+  font: 14px/1.65 var(--font-mono);
+}
+.output {
+  overflow: auto;
+  flex: 1;
+  padding: 16px 20px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.console pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.prompt {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 14px 6px 20px;
+  border-top: 1px solid var(--border);
+}
+.prompt:focus-within {
+  box-shadow: inset 3px 0 var(--primary);
+}
+.prompt input {
+  flex: 1;
+  min-width: 0;
+  outline: none;
+  caret-color: var(--primary);
+}
+
+.prompt-path {
+  max-width: 40%;
+  white-space: nowrap;
+  overflow: auto;
+  scrollbar-width: thin;
+}
+@media (max-width: 580px) {
+  .prompt {
+    flex-wrap: wrap;
+    row-gap: 0;
+  }
+  .prompt-path {
+    max-width: 100%;
+    width: 100%;
+  }
+  .output {
+    padding-block: 10px;
+  }
+}
